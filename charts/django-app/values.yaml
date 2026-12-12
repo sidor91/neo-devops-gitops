@@ -2,7 +2,7 @@
 # repository передає Argo CD (параметр з Terraform), tag оновлює Jenkins після кожної збірки.
 image:
   repository: ""
-  tag: "1-97fba9e"
+  tag: "2-5f339da"
   pullPolicy: IfNotPresent
 
 # Початкова кількість подів; далі кількістю керує HPA
